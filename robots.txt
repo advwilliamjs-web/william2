@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://williamjs.com.br/sitemap.xml
+Sitemap: https://williamadv.com.br/sitemap.xml
